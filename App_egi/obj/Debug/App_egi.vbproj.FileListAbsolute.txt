@@ -1,0 +1,14 @@
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\bin\Debug\App_egi.exe
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\bin\Debug\App_egi.pdb
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\bin\Debug\App_egi.xml
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\ResolveAssemblyReference.cache
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.Form1.resources
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.Resources.resources
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.vbproj.GenerateResource.Cache
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.exe
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.xml
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.pdb
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.Form_alternatif.resources
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.Form_Menu_Utama.resources
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.Form_penilaian.resources
+D:\Bahan Ajar VB III\google class room\App_egi\App_egi\obj\Debug\App_egi.Form_proses.resources
